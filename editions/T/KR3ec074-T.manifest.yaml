@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3ec074/T/v1
+canonical_location: https://kanripo.org/bkk/KR3ec074/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 穀類抄
+  identifiers:
+    krp: KR3ec074
+  tags:
+    kr-categories: KR3ec
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec074.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3ec074_001-T.yaml, hash: 'sha256:1b0af51c595e37624e2a4bcad865ed374765a7a1a09c0f642ae11257a09ae8ab'}
+table_of_contents: []
+hash: sha256:f80de73984c56ae3ac26b69a59c3903b4e43817872b95b8b400424516fffa83f
