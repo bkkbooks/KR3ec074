@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ec074/v1
 canonical_location: https://kanripo.org/bkk/KR3ec074/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 穀類抄
   identifiers:
@@ -20,4 +20,4 @@ assets:
     filename: KR3ec074_001.yaml
     hash: sha256:1b0af51c595e37624e2a4bcad865ed374765a7a1a09c0f642ae11257a09ae8ab
 table_of_contents: []
-hash: sha256:7425a440499d6801e0271f0d174457619a9e3f229932ba62a5b55b49d7b6fb63
+hash: sha256:5c0c1fabbec6e62605cc238b0874a1105310d6916b303a06061cec8e41183f71
